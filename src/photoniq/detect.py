@@ -21,7 +21,7 @@ def classify_decay(t: np.ndarray, decay: np.ndarray) -> dict:
         # EA-TD signature: τ ≈ 2ns, β=1 (single exp), χ² < 1.5
         if chi2 < 1.5 and 0.5 < tau < 5.0:
             # Distinguish EA-TD (τ≈2ns) from surface NR (τ≈0.5-1ns)
-            if 1.0 < tau < 3.5:
+            if 0.8 < tau < 4.0:
                 label = "EA-TD"
                 confidence = min(1.0, 1.0 - abs(tau - 2.1) / 2.1)
             else:
