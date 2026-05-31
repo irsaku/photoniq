@@ -1,0 +1,6 @@
+[project]
+name = "photoniq"
+version = "0.1.0"
+description = "AI-powered SiC wafer defect detection for sustainable manufacturing"
+requires-python = ">=3.10"
+dependencies = ["numpy","scipy"]
